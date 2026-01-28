@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindVault – Memory Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container">
+
+ 
+    <div id="start-screen" class="overlay">
+        <h1 class="logo">
+            <span class="logo-main">Mind</span><span class="logo-accent">Vault</span>
+        </h1>
+        <p class="tagline">Unlock your memory.</p>
+
+        <div class="start-options">
+            <select id="difficulty-select">
+                <option value="4">Easy (4×4)</option>
+                <option value="6">Medium (6×6)</option>
+                <option value="8">Hard (8×8)</option>
+            </select>
+            <button id="start-btn">Start Game</button>
+        </div>
+
+        <p id="best-score">Best: --</p>
+    </div>
+
+ 
+    <div id="controls">
+        <span id="moves">Moves: 0</span>
+        <span id="matches">Matches: 0</span>
+        <span id="timer">Time: 0s</span>
+        <span id="best-time">Best: --</span>
+    </div>
+
+    <div id="card-grid"></div>
+
+    <div id="options">
+        <button id="restart-btn">Restart</button>
+    </div>
+
+    <div id="message"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
